@@ -1,0 +1,13 @@
+{
+  "death.attack.realisticstart.knapping": "%1$s bled to death",
+  "item.realisticstart.clay_bucket": "Ceramic Bucket",
+  "item.realisticstart.clay_lava_bucket": "Ceramic Lava Bucket",
+  "item.realisticstart.clay_water_bucket": "Ceramic Water Bucket",
+  "item.realisticstart.filed_bone": "Filed Bone",
+  "item.realisticstart.flint_axe": "Primitive Flint Axe",
+  "item.realisticstart.flint_axe_head": "Primitive Flint Axe Head",
+  "item.realisticstart.flint_pickaxe": "Primitive Flint Pickaxe",
+  "item.realisticstart.flint_pickaxe_head": "Primitive Flint Pickaxe Head",
+  "item.realisticstart.raw_clay_bucket": "Clay Bucket",
+  "itemGroup.realisticstart.items": "Realistic Start"
+}

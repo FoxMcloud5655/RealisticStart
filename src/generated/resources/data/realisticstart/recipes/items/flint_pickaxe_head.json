@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "realisticstart:filed_bone"
+    },
+    "F": {
+      "item": "minecraft:flint"
+    }
+  },
+  "pattern": [
+    "B",
+    "F"
+  ],
+  "result": {
+    "item": "realisticstart:flint_pickaxe_head"
+  }
+}

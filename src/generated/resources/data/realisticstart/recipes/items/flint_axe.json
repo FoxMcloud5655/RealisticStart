@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "H": {
+      "item": "realisticstart:flint_axe_head"
+    },
+    "R": {
+      "tag": "forge:rods/wooden"
+    },
+    "S": {
+      "tag": "forge:string"
+    }
+  },
+  "pattern": [
+    "SH",
+    "RR"
+  ],
+  "result": {
+    "item": "realisticstart:flint_axe",
+    "nbt": "{Damage:0}"
+  }
+}

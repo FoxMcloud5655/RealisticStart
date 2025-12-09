@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "realisticstart:raw_clay_bucket"
+  },
+  "result": {
+    "item": "realisticstart:clay_bucket",
+    "nbt": "{Damage:0}"
+  }
+}
